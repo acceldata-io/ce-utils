@@ -61,7 +61,7 @@
         <service idref="KAFKA-282" />
         <service idref="KNOX-200" />
         <service idref="OOZIE-521" />
-        <service idref="ZEPPELIN-0120 " />
+        <service idref="ZEPPELIN-0120" />
     </available-services>
     <repository-info>
         <os family="redhat7">
